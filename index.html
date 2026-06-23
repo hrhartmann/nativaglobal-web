@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Nativa Global — Asesoría Ambiental Estratégica</title>
+  <meta name="description" content="Asesoría ambiental estratégica para minería, energía, portuario, logístico e inmobiliario a lo largo de Chile. 220 proyectos, 87% de RCA aprobadas en primera presentación."/>
+
+  <!-- Design system first (colors / type / spacing), then components -->
+  <link rel="stylesheet" href="styles/tokens.css"/>
+  <link rel="stylesheet" href="styles/main.css"/>
+
+  <!-- Componentes comunes (header / footer) -->
+  <script src="common/header.js"></script>
+  <script src="common/footer.js"></script>
+</head>
+<body>
+<div id="top">
+
+  <!-- HEADER (componente común — common/header.js) -->
+  <ng-header active="inicio"></ng-header>
+
+  <!-- ===================================================================
+       HERO — rotating Chilean-landscape slideshow
+       =================================================================== -->
+  <section class="ng-hero" id="inicio">
+    <div class="ng-hero-bg">
+      <div class="ng-hero-bg-img active" style="background-image:url('https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=2400&q=80')"></div>
+      <div class="ng-hero-bg-img" style="background-image:url('https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=2400&q=80')"></div>
+      <div class="ng-hero-bg-img" style="background-image:url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=2400&q=80')"></div>
+    </div>
+    <div class="ng-hero-scrim"></div>
+    <div class="ng-hero-grain"></div>
+
+    <div class="ng-hero-side">S 50° 56′ · W 73° 24′  ·  Torres del Paine · Magallanes</div>
+
+    <div class="ng-hero-inner">
+      <div class="ng-hero-eyebrow">
+        <span class="line"></span>
+        <span>Consultoría ambiental · Chile</span>
+        <span class="line"></span>
+        <span class="loc">EST. 2010</span>
+      </div>
+      <h1>
+        Nativa Global asesoría ambiental <span class="accent">estratégica,</span><br/>
+        aseguramos <span class="leaf">calidad.</span>
+      </h1>
+      <p class="ng-hero-lede">
+        Asesoría ambiental para minería, energía, portuario, logístico e inmobiliario — Todo Chile, desde el Altiplano a Magallanes. Más de 100 proyectos, 100% de aprobación para DIAs y tramitación.
+      </p>
+      <div class="ng-hero-cta-row">
+        <a class="ng-cta-btn ng-cta-btn--rust" href="contacto.html" style="height:48px;padding:0 22px;font-size:14px">
+          Solicitar propuesta
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a class="ng-ghost-btn" href="experiencia.html" style="height:48px;padding:0 22px;font-size:14px">
+          Ver casos
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="ng-hero-foot">
+      <div class="pair">
+        <span><span class="live-dot"></span>Equipo en terreno · <span data-hero-region>Torres del Paine · Magallanes</span></span>
+      </div>
+      <div class="pair">
+        <span>9 años · 100+ proyectos · 30+ clientes</span>
+        <div class="slides">
+          <div class="slide-dot active"></div>
+          <div class="slide-dot"></div>
+          <div class="slide-dot"></div>
+        </div>
+        <span data-hero-counter>01 / 03</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CLIENT STRIP
+       =================================================================== -->
+  <section class="ng-clients">
+    <div class="lbl">Empresas que confían</div>
+    <div class="ng-marquee">
+      <div class="ng-marquee-track">
+
+          <!-- Set A -->
+          <div class="ng-logo-chip"><img src="assets/company_logos/Logo_Parque_Arauco.svg" alt="Parque Arauco" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/toesca_logo.png" alt="Toesca Asset Management" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/ERM_consultancy_logo.jpg" alt="ERM" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/Logo-sonda-final.jpg" alt="Sonda" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/wsp_golder.jpg" alt="WSP Golder" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/dyc_logo.png" alt="DYC" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/san-martino.png" alt="Inversiones San Martino" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/fuenzalida.jfif" alt="Inmobiliaria Fuenzalida" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/grupo_coloso_logo.jfif" alt="Grupo Coloso" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/foa_logo.jfif" alt="Fibra Óptica Austral" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/ilzasupe.png" alt="Transportes Ilzauspe" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/space_wise_peru_logo.jfif" alt="Spacewise" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/dhelos_inm_logo.png" alt="Dhelos" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/netglobalis.png" alt="Netglobalis" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/pietra.png" alt="Pietra" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/imc.png" alt="IMC" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/images.png" alt="Cliente" loading="lazy"/></div>
+          <div class="ng-logo-chip"><img src="assets/company_logos/Rectangulo-8.svg" alt="Cliente" loading="lazy"/></div>
+
+          <!-- Set B (duplicado para el loop sin cortes; oculto a lectores de pantalla) -->
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/Logo_Parque_Arauco.svg" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/toesca_logo.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/ERM_consultancy_logo.jpg" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/Logo-sonda-final.jpg" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/wsp_golder.jpg" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/dyc_logo.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/san-martino.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/fuenzalida.jfif" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/grupo_coloso_logo.jfif" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/foa_logo.jfif" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/ilzasupe.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/space_wise_peru_logo.jfif" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/dhelos_inm_logo.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/netglobalis.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/pietra.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/imc.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/images.png" alt="" loading="lazy"/></div>
+          <div class="ng-logo-chip" aria-hidden="true"><img src="assets/company_logos/Rectangulo-8.svg" alt="" loading="lazy"/></div>
+
+        </div>
+      </div>
+  </section>
+
+  <!-- ===================================================================
+       PREVIEWS — one panel per inner page, alternating image / text
+       =================================================================== -->
+  <section class="ng-section">
+    <div class="ng-section-inner">
+      <div class="ng-services-head">
+        <div>
+          <div class="ng-eyebrow">
+            <span class="num">/ 02</span><span class="line"></span>Recorrido del sitio
+          </div>
+          <h2 class="ng-h2">
+            Descubre Nativa, <span class="accent">trabajemos en conjunto.</span>
+          </h2>
+        </div>
+        <div class="right">
+          Hemos organizado el sitio en cuatro secciones para ir directo al detalle que le interesa.
+        </div>
+      </div>
+
+      <div class="ng-previews">
+
+        <!-- 01 · Nosotros -->
+        <a class="ng-preview" href="nosotros.html">
+          <div class="img-wrap">
+            <div class="img" style="background-image:url('https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="grain"></div>
+            <div class="scrim"></div>
+            <div class="num-overlay">01</div>
+            <div class="label">Nosotros</div>
+          </div>
+          <div class="text-wrap">
+            <div class="meta">Sección 01 · Nosotros</div>
+            <h3>9 años acompañando proyectos en Chile</h3>
+            <p>Un equipo multidisciplinario de con esepecialidades en todas las áreas de la gestión ambiental.</p>
+            <div class="tags">
+              <span>Ambiental, Forestal, Agrónomo, Geográfico, Medio humano, Entre otros</span>
+              <span>Visitas a terreno</span>
+              <span>ISO 9001 / 14001</span>
+            </div>
+            <div class="cta">
+              Conocer al equipo
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- 02 · Servicios -->
+        <a class="ng-preview reverse" href="servicios.html">
+          <div class="img-wrap">
+            <div class="img" style="background-image:url('https://images.unsplash.com/photo-1418065460487-3e41a6c84dc5?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="grain"></div>
+            <div class="scrim"></div>
+            <div class="num-overlay">02</div>
+            <div class="label">Servicios</div>
+          </div>
+          <div class="text-wrap">
+            <div class="meta">Sección 02 · Servicios</div>
+            <h3>Del diagnóstico al cierre, un solo ciclo</h3>
+            <p>Estudios de impacto, permisos sectoriales, monitoreo, línea base hídrica, biodiversidad y cierre de faenas. Acompañamiento integral en todas las etapas.</p>
+            <div class="tags">
+              <span>DIA / EIA</span>
+              <span>PAS</span>
+              <span>Monitoreo</span>
+              <span>Cierre</span>
+            </div>
+            <div class="cta">
+              Ver servicios
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- 03 · Experiencia -->
+        <a class="ng-preview" href="experiencia.html">
+          <div class="img-wrap">
+            <div class="img" style="background-image:url('https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="grain"></div>
+            <div class="scrim"></div>
+            <div class="num-overlay">03</div>
+            <div class="label">Experiencia</div>
+          </div>
+          <div class="text-wrap">
+            <div class="meta">Sección 03 · Experiencia</div>
+            <h3>+100 proyectos en cinco sectores</h3>
+            <p>Energía, minería, portuario, logístico e inmobiliario — todo Chile. </p>
+            <div class="tags">
+              <span>Energía</span>
+              <span>Minería</span>
+              <span>Portuario</span>
+              <span>Logístico</span>
+              <span>Inmobiliario</span>
+            </div>
+            <div class="cta">
+              Ver casos
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </div>
+          </div>
+        </a>
+
+        <!-- 04 · Contacto -->
+        <a class="ng-preview reverse" href="contacto.html">
+          <div class="img-wrap">
+            <div class="img" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1400&q=80')"></div>
+            <div class="grain"></div>
+            <div class="scrim"></div>
+            <div class="num-overlay">04</div>
+            <div class="label">Contacto</div>
+          </div>
+          <div class="text-wrap">
+            <div class="meta">Sección 04 · Contacto</div>
+            <h3>Conversa con nosotros</h3>
+            <p>Cuéntenos del proyecto. Nuestra cotización incluye alcance técnico, equipo asignado y desglose de costos.</p>
+            <div class="tags">
+              <span>NDA opcional</span>
+              <span>Respuesta rápida</span>
+              <span>Cobertura nacional</span>
+            </div>
+            <div class="cta">
+              Solicitar propuesta
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       STATS — dark band
+       =================================================================== -->
+  <section class="ng-stats">
+    <div class="ng-stats-head">
+      <div>
+        <div class="eyebrow">/ 03 · Cifras</div>
+        <h2>Lo que la práctica deja <span class="accent">en números.</span></h2>
+      </div>
+      <div class="right">
+        Datos acumulados desde 2017. Auditables a solicitud y verificados anualmente como parte de nuestro sistema integrado de gestión ISO 9001 / 14001.
+      </div>
+    </div>
+    <div class="ng-stats-inner">
+      <div class="ng-stat">
+        <div class="num">100<sup>+</sup></div>
+        <div class="lab">Proyectos entregados a lo largo de Chile y Cono Sur.</div>
+      </div>
+      <div class="ng-stat">
+        <div class="num">XX<sup>%</sup></div>
+        <div class="lab">de RCA aprobadas en la primera presentación al SEA.</div>
+      </div>
+      <div class="ng-stat">
+        <div class="num">9<span class="small"> años</span></div>
+        <div class="lab">acompañando a empresas en proyectos de alto impacto.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CTA BAND
+       =================================================================== -->
+  <section class="ng-cta-band">
+    <div class="photo" style="background-image:url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2000&q=80')"></div>
+    <div class="ng-cta-band-inner">
+      <div>
+        <h2>¿Tiene un proyecto<br/><span class="em">que necesita salir bien?</span></h2>
+      </div>
+      <div>
+        <p>Conversemos. Una propuesta inicial tarda de 1 a 2 semanas e inluye todo lo necesario para comenzar.</p>
+        <div class="actions">
+          <a class="ng-cta-btn ng-cta-btn--rust" href="contacto.html" style="height:48px;padding:0 22px;font-size:14px">
+            Solicitar propuesta
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a class="ng-ghost-btn" href="nosotros.html" style="height:48px;padding:0 22px;font-size:14px">
+            Conocer al equipo
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (componente común — common/footer.js) -->
+  <ng-footer></ng-footer>
+
+  <!-- ===================================================================
+       FLOATING SIDE RAIL (revealed on scroll, see scripts/main.js)
+       =================================================================== -->
+  <div class="ng-side-rail">
+    <a href="contacto.html" title="Contacto" aria-label="Contacto">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+    </a>
+    <a href="#top" class="scrolltop" title="Volver arriba" aria-label="Volver arriba">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(180deg)"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+    </a>
+  </div>
+
+</div>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>

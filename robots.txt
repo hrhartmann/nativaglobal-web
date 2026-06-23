@@ -1,0 +1,4 @@
+# Staging — evitar indexación en buscadores mientras se revisa con el cliente.
+# Cambiar a "Allow: /" (o eliminar este archivo) al pasar a producción.
+User-agent: *
+Disallow: /
